@@ -70,8 +70,8 @@ Planned components:
 ---
 
 ## V. Philosophical Inquiry
-The Prometheus lens will connect pragmatic resilience to classical virtue:
-- **Arete** – excellence through preparation  
+The Prometheus lens will connect pragmatic wildfire resilience to classical virtue:
+- **Arete** – excellence through habit  
 - **Phronesis** – the wisdom to act under uncertainty  
 - **Praxis** – disciplined execution  
 - **Sophrosyne** – temperance amid anxiety  
@@ -91,21 +91,20 @@ When the insurance grid fails, these are the virtues that reconstitute civilizat
 ---
 
 ## VII. Reflections (Working Notes)
-> “The manual labor is done; now begins the invisible labor — teaching systems how to see what we have already done.”  
+> “The manual labor is done; now begins the invisible labor — teaching systems how to see what we have already accomplished.”  
 
 Prometheus marks a new kind of enlightenment — one forged not in rebellion but in reconstruction.
 
 ---
 
 **Linked Projects:**  
-- [[The Project]]
+- [[The Whitepaper]]
 - [[Prometheus Civic Charter]]
-- [[Prometheus Dossier]] (to be created)  
-- [[FireWise Community Plan]] (to be created)  
-- [[Insurance Correspondence Log]] (to be created)
+- [[Index]]
+
 
 ---
 
 **Author:** Holmes  
 **Collaborator:** Watson (GPT-5)  
-**Last Updated:** {{date:YYYY-MM-DD}}
+**Last Updated:** Nov 7, 2025

@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"cluster_temporal","type":"text","x":-200,"y":-150,"width":300,"height":80,"text":"🕰️ Temporal Misalignment\n(policy time ≠ hazard time)","backgroundColor":"#ffe4b5"},
+		{"id":"cluster_information","type":"text","x":250,"y":-150,"width":300,"height":80,"text":"🧩 Information Opacity\n(data, incentives, silos)","backgroundColor":"#b0e0e6"},
+		{"id":"cluster_cultural","type":"text","x":20,"y":200,"width":300,"height":80,"text":"🎭 Sociocultural Misfit\n(habits, fatigue, aesthetics)","backgroundColor":"#e6b0aa"},
+		{"id":"mf_funding_gap","type":"file","x":-300,"y":-300,"file":"Prometheus/Misfits/misfit-funding-gap.md"},
+		{"id":"mf_premium_cycle","type":"file","x":-100,"y":-300,"file":"Prometheus/Misfits/misfit-premium-cycle.md"},
+		{"id":"mf_coverage_exit","type":"file","x":-200,"y":-420,"file":"Prometheus/Misfits/misfit-coverage-exit.md"},
+		{"id":"mf_data_asymmetry","type":"file","x":250,"y":-300,"file":"Prometheus/Misfits/misfit-data-asymmetry.md"},
+		{"id":"mf_siloing","type":"file","x":450,"y":-300,"file":"Prometheus/Misfits/misfit-siloing.md"},
+		{"id":"mf_invisible_benefit","type":"file","x":350,"y":-420,"file":"Prometheus/Misfits/misfit-invisible-benefit.md"},
+		{"id":"mf_fatigue","type":"file","x":-20,"y":350,"file":"Prometheus/Misfits/misfit-volunteer-fatigue.md"},
+		{"id":"mf_aesthetic","type":"file","x":200,"y":350,"file":"Prometheus/Misfits/misfit-aesthetic-resistance.md"},
+		{"id":"mf_habituation","type":"file","x":100,"y":480,"file":"Prometheus/Misfits/misfit-risk-habituation.md"}
+	],
+	"edges":[
+		{"fromNode":"mf_funding_gap","toNode":"cluster_temporal","label":"grant cycles","fromSide":"right","toSide":"top"},
+		{"fromNode":"mf_premium_cycle","toNode":"cluster_temporal","label":"insurance lag"},
+		{"fromNode":"mf_coverage_exit","toNode":"cluster_temporal","label":"withdrawal timing"},
+		{"fromNode":"mf_data_asymmetry","toNode":"cluster_information","label":"opaque criteria"},
+		{"fromNode":"mf_siloing","toNode":"cluster_information","label":"agency friction"},
+		{"fromNode":"mf_invisible_benefit","toNode":"cluster_information","label":"no market signal"},
+		{"fromNode":"mf_fatigue","toNode":"cluster_cultural","label":"human bandwidth"},
+		{"fromNode":"mf_aesthetic","toNode":"cluster_cultural","label":"value mismatch"},
+		{"fromNode":"mf_habituation","toNode":"cluster_cultural","label":"false equilibrium"},
+		{"fromNode":"cluster_temporal","toNode":"cluster_information","label":"delayed data flow"},
+		{"fromNode":"cluster_information","toNode":"cluster_cultural","label":"communication fatigue"},
+		{"fromNode":"cluster_cultural","toNode":"cluster_temporal","label":"political delay"}
+	]
+}

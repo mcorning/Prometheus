@@ -1,0 +1,23 @@
+graph LR
+  vents_mesh["Vent screening (1/8")\n[House]"]
+  deck_combust["Combustibles under/against deck\n[House]"]
+  gutters_debris["Gutter debris\n[House]"]
+  address_visibility["Address visibility\n[House]"]
+  ladder_fuels["Ladder fuels near structure\n[Yard]"]
+  woodpile_distance["Woodpile distance\n[Yard]"]
+  resident_willing["Resident willingness\n[Community]"]
+  volunteer_capacity["Volunteer capacity\n[Community]"]
+  budget_constraint["Budget constraint\n[Community]"]
+  wind_exposure["Prevailing wind exposure\n[Environment]"]
+  vents_mesh -- "3-" --> wind_exposure
+  deck_combust -- "2-" --> woodpile_distance
+  gutters_debris -- "2-" --> wind_exposure
+  ladder_fuels -- "2-" --> wind_exposure
+  resident_willing -- "2+" --> volunteer_capacity
+  budget_constraint -- "1-" --> resident_willing
+  address_visibility -- "1+" --> volunteer_capacity
+  vents_mesh -- "1+" --> resident_willing
+
+%% You can add styling rules like:
+%% classDef high stroke-width:3px,stroke:#a33,fill:#fee;
+%% class vents_mesh high;

@@ -28,7 +28,7 @@ Oregon’s wildfire risk is no longer a seasonal phenomenon; it is a structural 
 Homeowners across Deschutes County and similar regions have implemented extensive mitigation — defensible space, fuel reduction, hardened structures — yet face widespread insurance non-renewals and policy withdrawals.  
 
 The **Prometheus Project**, founded in Sisters, Oregon, responds with a citizen-led framework that translates local mitigation into verifiable, research-backed, and policy-relevant data.  
-Its goal: to make resilience visible to the systems that can no longer see it.
+Its goal: to make wildfire resilience visible to the systems that can no longer understand it.
 
 ---
 

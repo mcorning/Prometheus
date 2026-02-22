@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"0bea55abf5807595","type":"file","file":"Collaboration/The Project.md","x":-242,"y":-362,"width":400,"height":400},
+		{"id":"da213b87264f80cd","type":"file","file":"Index.md","x":-660,"y":80,"width":400,"height":400},
+		{"id":"b2c023429b925b55","type":"file","file":"Civic/Prometheus Civic Charter.md","x":220,"y":80,"width":400,"height":400},
+		{"id":"de991d8c9e8035d4","type":"file","file":"Collaboration/PSU Collaboration.md","x":620,"y":640,"width":400,"height":400},
+		{"id":"46c1ff70bd536986","type":"file","file":"Collaboration/The Whitepaper.md","x":620,"y":1360,"width":400,"height":400},
+		{"id":"8fba4060b2c60249","type":"file","file":"Civic/Prometheus Dossier.md","x":-1220,"y":640,"width":400,"height":400},
+		{"id":"417d9fb95a6c934f","type":"file","file":"FireWise/FireWise Community Plan.md","x":-1220,"y":1240,"width":400,"height":400},
+		{"id":"d61c053951c0c1ee","type":"file","file":"Communication/Insurance Correspondence Log.md","x":-1220,"y":1760,"width":400,"height":400},
+		{"id":"0fbeac39ce3d4285","type":"file","file":"Communication/Tensors.md","x":-642,"y":1240,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"b9d20f33ad4b773d","fromNode":"da213b87264f80cd","fromSide":"right","toNode":"b2c023429b925b55","toSide":"left"},
+		{"id":"265ee15b36fdc86c","fromNode":"0bea55abf5807595","fromSide":"bottom","toNode":"da213b87264f80cd","toSide":"top"},
+		{"id":"033a5793fb46b2c7","fromNode":"0bea55abf5807595","fromSide":"bottom","toNode":"b2c023429b925b55","toSide":"top"},
+		{"id":"824318d4bcc62f05","fromNode":"da213b87264f80cd","fromSide":"bottom","toNode":"8fba4060b2c60249","toSide":"top"},
+		{"id":"e4abcc166b1261ff","fromNode":"da213b87264f80cd","fromSide":"bottom","toNode":"de991d8c9e8035d4","toSide":"top"},
+		{"id":"572bed8d3021bb42","fromNode":"de991d8c9e8035d4","fromSide":"bottom","toNode":"46c1ff70bd536986","toSide":"top"},
+		{"id":"fd61b0c8001229b1","fromNode":"da213b87264f80cd","fromSide":"bottom","toNode":"46c1ff70bd536986","toSide":"left"},
+		{"id":"808c9e62d1cc452b","fromNode":"8fba4060b2c60249","fromSide":"bottom","toNode":"417d9fb95a6c934f","toSide":"top"},
+		{"id":"172eadfbae81f0f6","fromNode":"417d9fb95a6c934f","fromSide":"bottom","toNode":"d61c053951c0c1ee","toSide":"top"},
+		{"id":"8629e7d6478289ab","fromNode":"417d9fb95a6c934f","fromSide":"right","toNode":"0fbeac39ce3d4285","toSide":"left"}
+	]
+}

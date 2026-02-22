@@ -1,0 +1,5 @@
+
+# Obsidian churn
+.obsidian/workspace*
+.obsidian/cache/
+.obsidian/plugins/

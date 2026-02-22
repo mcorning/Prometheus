@@ -1,0 +1,20 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "updated": "date",
+    "links": "multitext",
+    "kpi": "multitext",
+    "created": "datetime",
+    "last_reviewed": "date",
+    "domains": "multitext",
+    "homeowners": "checkbox",
+    "fire_district": "checkbox",
+    "insurers": "checkbox",
+    "county_city_government": "checkbox",
+    "state_legislature": "checkbox",
+    "community_networks": "checkbox",
+    "media_information": "checkbox"
+  }
+}

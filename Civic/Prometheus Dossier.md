@@ -3,7 +3,7 @@ title: Prometheus Dossier
 subtitle: Field Evidence & Mitigation Record
 category: Data Annex
 status: active
-parent: [[Prometheus Civic Charter]]
+parent: "[[Prometheus Civic Charter]]"
 tags:
   - Prometheus
   - evidence
@@ -39,9 +39,10 @@ Attach each image or document as an embedded file within this vault.
 ## III. Summary Metrics
 | Category | Quantity | Unit | Notes |
 |-----------|----------|------|-------|
-| Trees removed | | | |
+| Trees limbed | | | |
 | Defensible-space radius | | ft | |
 | Roof / vent upgrades | | | |
+| Porch hardware cloth | | | |
 | Labor hours | | hrs | |
 | Cost | | USD | |
 

@@ -1,0 +1,38 @@
+{
+	"nodes":[
+		{"id":"4022eabd59bc","type":"text","text":"**Symmetry**\nOutcome invariant under transformation.","x":2080,"y":0,"width":420,"height":140},
+		{"id":"da29efd8add8","type":"text","text":"**Quality**\nFelt coherence (Pirsig/Alexander).","x":2600,"y":0,"width":420,"height":140},
+		{"id":"3387c93c39a9","type":"text","text":"**Phronesis**\nPractical wisdom that preserves invariants.","x":3120,"y":0,"width":420,"height":140},
+		{"id":"bea4f43bee2b","type":"text","text":"**Democracy**\nArchitecture conserving truth, trust, justice.","x":3640,"y":0,"width":420,"height":140},
+		{"id":"cd2e43ee4d94","type":"text","text":"**Truth**\nEmpirical & verifiable signals.","x":2184,"y":220,"width":280,"height":120},
+		{"id":"41ac229f5ff9","type":"text","text":"**Trust**\nReliability of agents & processes.","x":2600,"y":220,"width":280,"height":120},
+		{"id":"bea71ca67a7e","type":"text","text":"**Justice**\nFairness of distribution & remedy.","x":3016,"y":220,"width":280,"height":120},
+		{"id":"e679d6175987","type":"text","text":"**Policy = Tensor Calculus**\nLocal adjustments that restore equilibrium.","x":3120,"y":110,"width":360,"height":120},
+		{"id":"5cb4662d4673","type":"text","text":"**Authoritarianism (Broken Symmetry)**\nDeclares a fixed frame; tears civic fabric.","x":2340,"y":440,"width":420,"height":140},
+		{"id":"2a076d0a5cfe","type":"text","text":"**Gravity Wells of Contradiction**\nWhere forces concentrate; high design leverage.","x":830,"y":440,"width":420,"height":140},
+		{"id":"0d40eff64873","type":"text","text":"**Cluster**\nRecurring tensions grouped; echoes of difference.","x":420,"y":-280,"width":420,"height":140},
+		{"id":"c36743c2a78f","type":"text","text":"**Misfit**\nLocal contradiction; source of stress.","x":-80,"y":-280,"width":420,"height":140},
+		{"id":"c4bc698b00ad","type":"text","text":"**Field**\nSystem of interacting forces across the space.","x":1140,"y":-280,"width":420,"height":140},
+		{"id":"a2e3420af357","type":"text","text":"**Tensor**\nLocal interaction geometry; multi‑vector relation.","x":1660,"y":-280,"width":420,"height":140}
+	],
+	"edges":[
+		{"id":"0b9333d51ba4","fromNode":"c36743c2a78f","fromSide":"right","toNode":"0d40eff64873","toSide":"left"},
+		{"id":"03f191cf166d","fromNode":"0d40eff64873","fromSide":"right","toNode":"c4bc698b00ad","toSide":"left"},
+		{"id":"0b57cd9c194b","fromNode":"c4bc698b00ad","fromSide":"right","toNode":"a2e3420af357","toSide":"left"},
+		{"id":"ce290e4f5690","fromNode":"a2e3420af357","fromSide":"right","toNode":"4022eabd59bc","toSide":"left"},
+		{"id":"e1bb9ec00fe7","fromNode":"4022eabd59bc","fromSide":"right","toNode":"da29efd8add8","toSide":"left"},
+		{"id":"d5039197f3c2","fromNode":"da29efd8add8","fromSide":"right","toNode":"3387c93c39a9","toSide":"left"},
+		{"id":"ec4264b83517","fromNode":"3387c93c39a9","fromSide":"right","toNode":"bea4f43bee2b","toSide":"left"},
+		{"id":"6679ee4e57b6","fromNode":"0d40eff64873","fromSide":"right","toNode":"2a076d0a5cfe","toSide":"left","label":"emerge at"},
+		{"id":"4b23a864c542","fromNode":"2a076d0a5cfe","fromSide":"right","toNode":"c4bc698b00ad","toSide":"left","label":"shape"},
+		{"id":"ff10412df529","fromNode":"4022eabd59bc","fromSide":"bottom","toNode":"cd2e43ee4d94","toSide":"top","label":"conserved as"},
+		{"id":"9e854cbe6ed7","fromNode":"cd2e43ee4d94","fromSide":"top","toNode":"bea4f43bee2b","toSide":"bottom","label":"sustains"},
+		{"id":"1b159ac6b360","fromNode":"4022eabd59bc","fromSide":"bottom","toNode":"41ac229f5ff9","toSide":"top","label":"conserved as"},
+		{"id":"220c36e94d99","fromNode":"41ac229f5ff9","fromSide":"top","toNode":"bea4f43bee2b","toSide":"bottom","label":"sustains"},
+		{"id":"c38d0524f100","fromNode":"4022eabd59bc","fromSide":"bottom","toNode":"bea71ca67a7e","toSide":"top","label":"conserved as"},
+		{"id":"e5c92064665c","fromNode":"bea71ca67a7e","fromSide":"top","toNode":"bea4f43bee2b","toSide":"bottom","label":"sustains"},
+		{"id":"58fe779fbf4a","fromNode":"3387c93c39a9","fromSide":"right","toNode":"e679d6175987","toSide":"left","label":"chooses"},
+		{"id":"4775b3b5c532","fromNode":"e679d6175987","fromSide":"right","toNode":"bea4f43bee2b","toSide":"left","label":"reforms"},
+		{"id":"a6cad120ceb7","fromNode":"4022eabd59bc","fromSide":"bottom","toNode":"5cb4662d4673","toSide":"top","label":"fails when"}
+	]
+}

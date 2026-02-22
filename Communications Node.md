@@ -1,1 +1,0 @@
-This is where interested parties can leave messages.
